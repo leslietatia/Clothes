@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Clothes",
+    "slug": "clothes",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "clothes",
+    "userInterfaceStyle": "light",
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Clothes necesita acceso a tus fotos para agregar prendas a tu armario.",
+          "cameraPermission": "Clothes necesita acceso a la camara para fotografiar tus prendas."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    }
+  }
+}
