@@ -2,6 +2,24 @@
 
 App de armario inteligente: React Native + Expo Router (pestanas) + TypeScript.
 
+## Autores
+- Leslie Marin
+- Andrés Moreira
+
+## Problematica
+La aplicación Clothes resuelve la dificultad diaria de organizar, visualizar y combinar las prendas disponibles en el armario, evitando la pérdida de tiempo al elegir qué vestir y el desaprovechamiento de ropa olvidada. Mediante el registro fotográfico y el análisis con inteligencia artificial, la herramienta automatiza la clasificación por categoría, color y estilo, generando sugerencias de conjuntos coherentes según cada ocasión para optimizar el uso del guardarropa personal.
+
+## Modulos y funcionalidades
+Navegación principal por pestañas (app/(tabs)/): Barra inferior configurada con 3 vistas conectadas mediante contexto global en tiempo real (Mi Armario, Subir Ropa y Outfits IA).
+
+Gestión y visualización del armario (index.tsx y PrendaCard.tsx): Cuadrícula de prendas guardadas con contador total, etiquetas de categoría, color y estilo, sistema de filtros rápidos, eliminación de prendas y vista de estado vacío (EstadoVacio.tsx).
+
+Registro y digitalización de prendas (agregar.tsx): Captura de fotografías desde la cámara o selección desde la galería (expo-image-picker), previsualización de imagen y edición manual mediante selectores (SelectorOpciones.tsx).
+
+Análisis y recomendación con Inteligencia Artificial (services/): Módulo de reconocimiento de prendas y generación de conjuntos combinables por ocasión (outfits.tsx y OutfitCard.tsx), integrado con la API de Gemini (iaGemini.ts), reglas de colorimetría (colorimetria.ts) y modo de respaldo local sin conexión (iaLocal.ts).
+
+Estado global y lógica desacoplada (ArmarioContext.tsx y useArmario.ts): Manejo centralizado del inventario, guardado de outfits favoritos, permisos del dispositivo y configuración del entorno ejecutándose en Expo.
+
 ## Requisitos
 
 - Expo SDK 58 (React Native 0.88, React 19.3).
